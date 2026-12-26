@@ -36,3 +36,50 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* Custom style */
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/source-sans-3@5/files/source-sans-3-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+body, h1, h2, h3, h4, h5, h6, .masthead__inner-wrap,
+.sidebar p, .sidebar li, .sidebar .author__name {
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+
+.archive .page__title {
+  margin-bottom: 1.5em;
+  font-weight: 600;
+}
+
+.research-section {
+  max-width: 720px;
+  margin-bottom: 3em;
+}
+
+.research-section h2 {
+  margin: 0 0 0.9em;
+  padding-bottom: 0.45em;
+  border-bottom: 1px solid #d5dbdf;
+  color: #1f5673;
+  font-weight: 400;
+}
+
+.research-section .paper-title {
+  margin: 0 0 1em;
+  font-size: 1.1em;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.research-section .paper-title span {
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+html[data-theme="dark"] .research-section h2 {
+  color: #9fd0e6;
+  border-color: #7a8288;
+}
