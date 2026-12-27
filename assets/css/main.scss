@@ -83,3 +83,13 @@ html[data-theme="dark"] .research-section h2 {
   color: #9fd0e6;
   border-color: #7a8288;
 }
+
+
+/* Teaching page */
+.course-list, .course-list ul { margin: 0; padding-left: 1.2em; }
+.course-list > li { margin-bottom: 1.5em; }
+.course-list ul { margin-top: 0.4em; }
+.course-list li { font-size: 1em; }
+.course-head { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1.5em; }
+.course-head span { opacity: 0.8; }
+.course-head strong { font-weight: 600; }
